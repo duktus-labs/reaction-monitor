@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-06T10:50:38.646Z",
-  "overall": "operational",
+  "checked_at": "2026-12-06T18:56:02.726Z",
+  "overall": "down",
   "components": {
     "web": {
       "status": "operational",
-      "latency_ms": 582
+      "latency_ms": 470
     },
     "chat": {
-      "status": "operational"
+      "status": "down"
     },
     "doku": {
-      "status": "operational"
+      "status": "down"
     },
     "voice": {
-      "status": "operational"
+      "status": "down"
     },
     "b2b": {
-      "status": "operational"
+      "status": "down"
     }
   },
-  "backend_latency_ms": 134
+  "backend_latency_ms": 10002
 }
