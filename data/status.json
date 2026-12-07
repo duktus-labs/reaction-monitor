@@ -1,23 +1,24 @@
 {
-  "checked_at": "2026-12-06T18:56:02.726Z",
-  "overall": "down",
+  "checked_at": "2026-12-07T00:59:41.160Z",
+  "overall": "operational",
   "components": {
     "web": {
       "status": "operational",
-      "latency_ms": 470
+      "latency_ms": 581
     },
     "chat": {
-      "status": "down"
+      "status": "operational"
     },
     "doku": {
-      "status": "down"
+      "status": "operational"
     },
     "voice": {
-      "status": "down"
+      "status": "operational"
     },
     "b2b": {
-      "status": "down"
+      "status": "operational"
     }
   },
-  "backend_latency_ms": 10002
+  "note": "Planmäßige nächtliche Wartung (00:00–06:00 Uhr)",
+  "backend_latency_ms": 161
 }
