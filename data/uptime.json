@@ -1,44 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-14",
-      "web": {
-        "up": 5,
-        "degraded": 0,
-        "down": 0,
-        "maintenance": 0,
-        "total": 5
-      },
-      "chat": {
-        "up": 5,
-        "degraded": 0,
-        "down": 0,
-        "maintenance": 0,
-        "total": 5
-      },
-      "doku": {
-        "up": 5,
-        "degraded": 0,
-        "down": 0,
-        "maintenance": 0,
-        "total": 5
-      },
-      "voice": {
-        "up": 5,
-        "degraded": 0,
-        "down": 0,
-        "maintenance": 0,
-        "total": 5
-      },
-      "b2b": {
-        "up": 5,
-        "degraded": 0,
-        "down": 0,
-        "maintenance": 0,
-        "total": 5
-      }
-    },
-    {
       "date": "2026-09-15",
       "web": {
         "up": 7,
@@ -3384,6 +3346,44 @@
     },
     {
       "date": "2026-12-15",
+      "web": {
+        "up": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0,
+        "total": 1
+      },
+      "chat": {
+        "up": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0,
+        "total": 1
+      },
+      "doku": {
+        "up": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0,
+        "total": 1
+      },
+      "voice": {
+        "up": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0,
+        "total": 1
+      },
+      "b2b": {
+        "up": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0,
+        "total": 1
+      }
+    },
+    {
+      "date": "2026-12-16",
       "web": {
         "up": 1,
         "degraded": 0,
