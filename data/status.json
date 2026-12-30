@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-30T10:34:01.097Z",
+  "checked_at": "2026-12-30T18:26:02.678Z",
   "overall": "operational",
   "components": {
     "web": {
       "status": "operational",
-      "latency_ms": 632
+      "latency_ms": 466
     },
     "chat": {
       "status": "operational"
@@ -19,5 +19,5 @@
       "status": "operational"
     }
   },
-  "backend_latency_ms": 142
+  "backend_latency_ms": 101
 }
