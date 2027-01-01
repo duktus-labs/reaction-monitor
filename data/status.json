@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-31T19:00:40.843Z",
+  "checked_at": "2027-01-01T00:15:28.049Z",
   "overall": "operational",
   "components": {
     "web": {
       "status": "operational",
-      "latency_ms": 561
+      "latency_ms": 655
     },
     "chat": {
       "status": "operational"
@@ -19,5 +19,6 @@
       "status": "operational"
     }
   },
-  "backend_latency_ms": 142
+  "note": "Planmäßige nächtliche Wartung (00:00–06:00 Uhr)",
+  "backend_latency_ms": 188
 }
